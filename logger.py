@@ -1,1 +1,14 @@
-echo "# Logging Module" > logger.py echo "" >> logger.py echo "import datetime" >> logger.py echo "" >> logger.py echo "def log(message, level=\"INFO\"):" >> logger.py echo "    \"\"\"Log message with timestamp and level\"\"\"" >> logger.py echo "    timestamp = datetime.datetime.now().isoformat()" >> logger.py echo "    print(f\"[{timestamp}] {level}: {message}\")" >> logger.py echo "" >> logger.py echo "def debug(message):" >> logger.py echo "    log(message, \"DEBUG\")" >> logger.py echo "" >> logger.py echo "def error(message):" >> logger.py echo "    log(message, \"ERROR\")" >> logger.py
+# Logging Module
+
+import datetime
+
+def log(message, level="INFO"):
+    """Log message with timestamp and level"""
+    timestamp = datetime.datetime.now().isoformat()
+    print(f"[{timestamp}] {level}: {message}")
+
+def debug(message):
+    log(message, "DEBUG")
+
+def error(message):
+    log(message, "ERROR")
